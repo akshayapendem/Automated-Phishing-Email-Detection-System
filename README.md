@@ -1,4 +1,4 @@
-# phishGuard - Automated Phishing Email Detection System
+# PhishGuard - Automated Phishing Email Detection System
 ## Overview
 - PhishGuard is a Python automated Phishing email Detedtion tool used to detect Suspicious Emails Automatically.
 - It can handle multiple Emails at a time and Extract  URLs and display results.
