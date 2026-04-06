@@ -1,0 +1,3 @@
+Hello user,
+Your account is locked!
+Click here: http://fakebank-login.com
